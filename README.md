@@ -10,5 +10,5 @@ creare un branch, fare una modifica, aprire una pull request e fonderla.
 ## Come contribuire
 
 1. Crea un branch dalla `main`.
-2. Fai le tue modifche.
+2. Fai le tue modifiche.
 3. Apri una pull request descrivendo cosa hai cambiato.
